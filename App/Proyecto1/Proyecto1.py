@@ -1,0 +1,6 @@
+print("Generador de marcas de tacos 1.0\n")
+print("Responde estas dos preguntas\n ")
+palabra_1 = input("¿Cuál es tu ingrediente o sabor favorito?: ")
+palabra_2 = input("Escribe un adjetivo divertido o intenso (ej. Bravo, Loco, Supremo)")
+print("Calentando el comal de las ideas...")
+print("El nombre ideal sería: " + palabra_1 + " " +palabra_2 )
